@@ -1,0 +1,19 @@
+{
+  "name": "mlse-dashboard-client",
+  "version": "0.0.0",
+  "description": "React frontend for MLSE Dashboard — Maple Leafs schedule, standings, and live scores",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.8"
+  }
+}
